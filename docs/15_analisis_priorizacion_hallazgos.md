@@ -2,26 +2,26 @@
 
 ### 15.1 Síntesis comparativa: resultados cuantitativos frente a hallazgos cualitativos
 
-Para evitar sesgos de interpretación, se separaron las mediciones objetivas recolectadas en la prueba de usabilidad de las observaciones cualitativas obtenidas mediante inspección experta, recorrido de accesibilidad y pensamiento en voz alta (*think-aloud*).
+Para evitar sesgos de interpretación, se separaron los valores cuantitativos del **escenario simulado** (secciones 12 y 13) de las observaciones cualitativas hechas sobre el prototipo mediante inspección experta y revisión de accesibilidad. Las primeras son hipótesis; las segundas son observaciones reales.
 
-| Dimensión | Resultados cuantitativos (métricas medidas) | Hallazgos cualitativos (comportamiento y causas raíz) |
+| Dimensión | Resultados cuantitativos (simulados) | Hallazgos cualitativos (causas raíz) |
 | :--- | :--- | :--- |
-| **Eficiencia en reserva (T1)** | Tiempo promedio de **42,25 s** en tareas exitosas (cumple la meta RNF01 de ≤ 45 s), **3,5 toques** (supera la meta de 3) y **80 %** de éxito (P3 no completó la tarea). | Los usuarios dudan ante los filtros superiores sin estado visible («Campus», «Hoy») y repiten toques de verificación. El recuadro vacío de fotografía en P03 distrae la exploración inicial. |
+| **Eficiencia en reserva (T1)** | Tiempo promedio de **42,25 s** en tareas exitosas (cumple la meta RNF01 de ≤ 45 s), **3,5 toques** (supera la meta de 3) y **80 %** de éxito (P3 no completó la tarea). | Los filtros superiores no muestran su estado («Campus», «Hoy»), lo que llevaría a repetir toques de verificación (H1, A4). El recuadro vacío de fotografía en P03 distrae la exploración inicial (H8). |
 | **Comprensión de reglas críticas (T3)** | Solo **40 %** (2/5) logra explicar la regla de confirmación de llegada y el plazo de 10 minutos; **SEQ = 4,4 / 7**. | La advertencia en P03 aparece en tipografía pequeña, gris y debajo del botón principal, quedando fuera del foco de atención antes de confirmar. |
-| **Gestión de reserva activa (T4)** | Solo **40 %** (2/5) identifica *Liberar sala* como primera acción al desocupar antes de tiempo; **SEQ = 4,4 / 7**. | Existe ambigüedad semántica entre *Liberar sala* y *Cancelar reserva*. Además, *Cancelar reserva* y *Reportar un problema* comparten el mismo estilo visual sin jerarquía de riesgo. |
-| **Lectura de estados (T2)** | **100 %** (5/5) identifica correctamente los tres estados y selecciona la sala disponible; **SEQ = 6,4 / 7**. | La combinación de color, ícono y etiqueta funciona correctamente, aunque los usuarios piden precisión en minutos para el estado *Se libera pronto*. |
-| **Percepción global y accesibilidad** | Puntaje **SUS promedio de 70,0 / 100** (sobre el umbral de 68) y 5 hallazgos de accesibilidad documentados (apartado 14). | La experiencia general se percibe clara, pero la falta de bordes con contraste suficiente en acciones secundarias (P04) y la proximidad entre bloques horarios (P03) penalizan la confianza de uso. |
+| **Gestión de reserva activa (T4)** | Solo **40 %** (2/5) identifica *Liberar sala* como primera acción al desocupar antes de tiempo; **SEQ = 4,4 / 7**. | Existe ambigüedad semántica entre *Liberar sala* y *Cancelar reserva* (H4, H5). Además, *Cancelar reserva* y *Reportar un problema* comparten el mismo estilo visual sin jerarquía de riesgo. |
+| **Lectura de estados (T2)** | **100 %** (5/5) identifica correctamente los tres estados y selecciona la sala disponible; **SEQ = 6,4 / 7**. | La combinación de color, ícono y etiqueta funciona correctamente, aunque la etiqueta *Se libera pronto* no indica cuántos minutos faltan (H2). |
+| **Percepción global y accesibilidad** | Puntaje **SUS promedio de 70,0 / 100** (sobre el umbral de 68) y 5 hallazgos de accesibilidad documentados (apartado 14, estos sí medidos sobre el prototipo). | Los criterios de contraste se cumplen en general, pero la falta de bordes con contraste suficiente en acciones secundarias (P04) y la proximidad entre bloques horarios (P03) penalizan la confianza de uso. |
 
 ---
 
 ### 15.2 Consolidación por frecuencia y severidad
 
-Al triangular las tres fuentes de evaluación (heurística, prueba con usuarios y accesibilidad), varios hallazgos convergieron sobre los mismos componentes de la interfaz. Se agruparon en **10 problemas únicos (`P-01` a `P-10`)**, asignando a cada uno su severidad de Nielsen (1 a 4) y su frecuencia de aparición observada en usuarios (0 a 5 participantes; para hallazgos detectados únicamente en inspección experta/accesibilidad se asigna frecuencia base = 1).
+Al triangular las tres fuentes (evaluación heurística, escenario simulado de uso y accesibilidad), varios hallazgos convergieron sobre los mismos componentes de la interfaz. Se agruparon en **10 problemas únicos (`P-01` a `P-10`)**, asignando a cada uno su severidad de Nielsen (1 a 4) y su frecuencia **simulada** (0 a 5 participantes simulados; para hallazgos detectados únicamente en inspección experta o accesibilidad se asigna frecuencia base = 1). Las fuentes se identifican así: **H** = evaluación heurística (11), **U** = hipótesis de uso del escenario (12.3), **A** = accesibilidad (14).
 
-| ID Único | Problema consolidado | Fuentes origen | Pantalla | Severidad (1–4) | Frecuencia usuarios (0–5) | Índice de riesgo (Sev. × Frec.) |
+| ID Único | Problema consolidado | Fuentes origen | Pantalla | Severidad (1–4) | Frecuencia simulada (0–5) | Índice de riesgo (Sev. × Frec.) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | **P-01** | **Invisibilidad de la regla de confirmación en 10 minutos:** El aviso de caducidad pasa desapercibido bajo el botón principal y su texto es pequeño y de baja jerarquía visual. | H3, U4, A5 | P03 | 3 (Mayor) | 3/5 (60 %) | **9** |
-| **P-02** | **Ambigüedad entre *Liberar sala* y *Cancelar reserva*:** Los usuarios no distinguen cuándo usar cada acción ni perciben el riesgo destructivo de cancelar. | H4, H5, U5, A2 | P04 | 3 (Mayor) | 3/5 (60 %) | **9** |
+| **P-02** | **Ambigüedad entre *Liberar sala* y *Cancelar reserva*:** Las personas podrían no distinguir cuándo usar cada acción ni percibir el riesgo destructivo de cancelar. | H4, H5, U5, A2 | P04 | 3 (Mayor) | 3/5 (60 %) | **9** |
 | **P-03** | **Falta de estado explícito en filtros superiores:** Los *chips* «Campus» y «Hoy» no muestran el valor seleccionado ni atributos de estado accesible. | H1, U1, A4 | P02 | 3 (Mayor) | 3/5 (60 %) | **9** |
 | **P-04** | **Falta de precisión temporal en estado *Se libera pronto*:** La etiqueta no indica cuántos minutos faltan para que la sala quede libre. | H2, U3 | P02 | 2 (Menor) | 3/5 (60 %) | **6** |
 | **P-05** | **Recuadro vacío de fotografía desplazando bloques horarios:** Ocupa el 20 % superior de P03 sin aportar información y genera paradas vacías de foco. | H8, U2, A4 | P03 | 2 (Menor) | 2/5 (40 %) | **4** |
@@ -31,7 +31,9 @@ Al triangular las tres fuentes de evaluación (heurística, prueba con usuarios 
 | **P-09** | **Falta de vistas para estados de error:** No existen pantallas diseñadas para bloque tomado en paralelo, sin salas o pérdida de conexión. | H10 | P02–P04 | 2 (Menor) | 1 (Inspección) | **2** |
 | **P-10** | **Inconsistencias menores de microcopy y puntuación:** Mayúsculas irregulares («4 Personas»), guiones sin espacio («Hoy-elige») y minúscula inicial. | H12 | P02–P03 | 1 (Cosmético) | 1 (Inspección) | **1** |
 
-**Nota sobre la frecuencia.** Para los hallazgos detectados solo por inspección experta o accesibilidad se asignó frecuencia 1. Es una convención del equipo y no equivale a haber observado el problema en una persona usuaria: los índices de P-06 a P-10 son un piso y se confirmarán en la re-prueba (sección 16.5).
+**Nota sobre la frecuencia.** Las frecuencias de 2/5 y 3/5 salen del escenario simulado y no son observaciones. Para los hallazgos detectados solo por inspección se asignó frecuencia 1, una convención del equipo. Los índices se confirmarán con las sesiones reales (secciones 12.4 y 16.5).
+
+**Robustez de la priorización.** Los cinco problemas de severidad 3 (P-01, P-02, P-03, P-06 y P-07) son los mismos con o sin la frecuencia simulada, y los siete problemas de las prioridades 1 y 2 tienen al menos una fuente observada sobre el prototipo (H o A). Por eso el orden general no depende de los datos simulados; solo el orden fino dentro de cada nivel.
 
 ---
 
@@ -41,13 +43,13 @@ Combinando severidad y frecuencia mediante el índice de riesgo ($\text{Sev.} \t
 
 | Prioridad | Criterio de clasificación | Problemas incluidos | Orden de atención | Justificación de impacto |
 | :---: | :--- | :---: | :---: | :--- |
-| **Prioridad 1 (Crítica)** | Índice $\ge 9$ (Severidad Mayor + Alta frecuencia en usuarios) | **P-01, P-02, P-03** | **1.º al 3.º** | Resuelven directamente los fallos de comprensión en T3 y T4 (40 % de éxito) y reducen los toques redundantes y la desorientación en T1 (meta: 3 toques). |
+| **Prioridad 1 (Crítica)** | Índice $\ge 9$ (Severidad Mayor + Alta frecuencia simulada) | **P-01, P-02, P-03** | **1.º al 3.º** | Resuelven directamente los fallos de comprensión anticipados en T3 y T4 (40 % en el escenario) y reducen los toques redundantes y la desorientación en T1 (meta: 3 toques). |
 | **Prioridad 2 (Alta / Media)** | Índice entre $3$ y $6$ (Severidad Mayor puntual o Menor recurrente) | **P-04, P-05, P-06, P-07** | **4.º al 7.º** | Mejoran la toma de decisiones sobre salas por liberarse, limpian la jerarquía visual de P03 y corrigen barreras de contraste y toque (WCAG 1.4.11 y 2.5.8). |
 | **Prioridad 3 (Baja)** | Índice $\le 2$ (Cosméticos o casos borde) | **P-08, P-09, P-10** | **8.º al 10.º** | Pulen la consistencia editorial, añaden atajos de eficiencia y completan flujos de contingencia sin bloquear la tarea principal. |
 
 #### Matriz severidad × frecuencia
 
-| Severidad \ Frecuencia en usuarios | 1 (solo inspección) | 2/5 (40 %) | 3/5 (60 %) |
+| Severidad \ Frecuencia simulada | 1 (solo inspección) | 2/5 (40 %) | 3/5 (60 %) |
 | :--- | :---: | :---: | :---: |
 | **4 · Catastrófico** | — | — | — |
 | **3 · Mayor** | P-06, P-07 | — | **P-01, P-02, P-03** |

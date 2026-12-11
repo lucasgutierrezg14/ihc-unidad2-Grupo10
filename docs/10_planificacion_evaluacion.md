@@ -1,5 +1,7 @@
 ## 10. Planificación de la evaluación
 
+> **Estado de ejecución.** Este apartado es el **plan** de la prueba con usuarios. Las sesiones con participantes reales **no se realizaron** dentro del plazo de la entrega; en su lugar se hizo una simulación (sección 12) y se dejó listo el instrumental para ejecutarlas (sección 12.4).
+
 ### 10.1 Objetivo
 
 Determinar si una persona del perfil principal (estudiante de pregrado, 18 a 26 años) puede **consultar la disponibilidad de una sala y reservarla en tres toques y menos de 45 segundos**, entiende el estado de cada sala y comprende la regla de llegada, e identificar los problemas de usabilidad y accesibilidad que deben corregirse en la siguiente iteración.
@@ -16,7 +18,7 @@ Objetivos específicos:
 | Aspecto | Definición |
 | :--- | :--- |
 | **Perfil** | Estudiantes de pregrado que han reservado o buscado salas de estudio, con uso habitual de teléfono móvil (usuario principal del apartado 1.2 de la Unidad 2). |
-| **Cantidad** | 5 personas (mínimo exigido: 3). Cinco permite detectar la mayor parte de los problemas recurrentes en una prueba cualitativa (Nielsen, 2000). |
+| **Cantidad** | 5 personas planificadas (mínimo exigido: 3). Cinco permite detectar la mayor parte de los problemas recurrentes en una prueba cualitativa (Nielsen, 2000). |
 | **Exclusión** | Integrantes del grupo y quienes participaron en el diseño o conocen el prototipo. |
 | **Reclutamiento** | Compañeros de la universidad fuera del grupo, por conveniencia. Es una muestra pequeña y no probabilística: los resultados no son generalizables. |
 | **Consentimiento** | Se informa el propósito, que se evalúa el prototipo y no a la persona, y que pueden detenerse en cualquier momento. Los datos se registran con un código (P1 a P5), sin nombre. |

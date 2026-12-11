@@ -31,9 +31,10 @@
 ---
 
 ## Estructura del Repositorio
-* `/docs`: Borradores de cada apartado del informe técnico y documentos de trabajo.
-* `/prototipo`: Bocetos iniciales, capturas de wireframes y enlace al prototipo navegable.
-* `/evidencias`: Capturas de pantalla del proceso de diseño, reuniones, sesiones de prueba y validación de avances.
+* `/docs`: Documentos de cada apartado del informe técnico (Unidad 2: 01 a 09; Unidad 3: 10 a 16).
+* `/prototipo`: Capturas del prototipo, tablero de estilo, propuesta de rediseño (iteración 2) y enlace al prototipo navegable.
+* `/evidencias`: Capturas del proceso de diseño y de las mediciones, y el kit de sesiones de usabilidad (guion, registro, SUS, SEQ y bitácora) en `Kit_sesiones_usabilidad_Unidad3.xlsx`.
+* `/informe`: Texto fuente de la introducción del informe de la Unidad 3.
 
 ---
 
@@ -61,8 +62,10 @@ Los archivos continúan la numeración de la Unidad 2 (10 a 16). La primera colu
 | :---: | :--- | :--- |
 | 1 | [Planificación de la evaluación](docs/10_planificacion_evaluacion.md) | Equipo |
 | 2 | [Evaluación heurística](docs/11_evaluacion_heuristica.md) | Equipo |
-| 3 | [Prueba de usabilidad con usuarios](docs/12_prueba_usabilidad.md) | Equipo |
-| 4 | [Métricas de usabilidad y UX](docs/13_metricas_usabilidad_ux.md) | Equipo |
+| 3 | [Prueba de usabilidad con usuarios (estado, escenario simulado y plan)](docs/12_prueba_usabilidad.md) | Equipo |
+| 4 | [Métricas de usabilidad y UX (con datos simulados)](docs/13_metricas_usabilidad_ux.md) | Equipo |
 | 5 | [Evaluación de accesibilidad](docs/14_evaluacion_accesibilidad.md) | Equipo |
 | 6 y 7 | [Análisis y priorización de hallazgos](docs/15_analisis_priorizacion_hallazgos.md) | Equipo |
 | 8 | [Propuesta de rediseño e iteración](docs/16_propuesta_rediseno.md) | Equipo |
+
+**Estado de la prueba con usuarios.** Las sesiones con participantes reales no se realizaron dentro del plazo de la entrega. Los documentos 12, 13 y 15 usan un escenario simulado, rotulado como tal, para verificar el método de medición. El instrumental para ejecutar las sesiones reales está en `/evidencias`, y el plan para hacerlo está en la sección 12.4 del documento 12.
