@@ -15,6 +15,8 @@ Las sesiones se ejecutaron de forma moderada y presencial utilizando un teléfon
 
 *\*Nota: P3 excedió el umbral de tiempo y requirió una orientación mínima del moderador para identificar los filtros superiores.*
 
+*Los promedios de tiempo, toques y errores de la fila final incluyen a P3. En el apartado 13 se reportan además solo con las tareas exitosas (42,25 s; 3,5 toques; 0,5 errores).*
+
 ---
 
 ### 12.2 Bitácora consolidada de hallazgos observados (Anexo A)
