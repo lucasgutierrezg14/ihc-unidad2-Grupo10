@@ -1,8 +1,9 @@
-# Proyecto Unidades  3 – Interacción Humano Computador (Grupo 10)
+# Proyecto Unidad 3 – Interacción Humano Computador (Grupo 10)
 
 **Institución:** Universidad Mayor
 **Asignatura:** Interacción Humano Computador
 **Tema / Problema de interacción:** Plataforma interactiva para la consulta y reserva de salas de estudio universitarias.
+**Alcance:** Evaluación e iteración del prototipo diseñado en la Unidad 2. Los documentos de ambas unidades se conservan en este repositorio.
 **Prototipo navegable:** [Abrir el prototipo en Figma](https://www.figma.com/design/Pu9Fsc8kWGA1VjNskBMF9d/IHC?node-id=0-1)
 
 ---
