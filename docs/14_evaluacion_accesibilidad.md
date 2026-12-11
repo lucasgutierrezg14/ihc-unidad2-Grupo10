@@ -1,6 +1,6 @@
 ## 14. Evaluación de accesibilidad (WCAG 2.2)
 
-Se auditó el prototipo navegable (pantallas P02, P03 y P04, marco 390 × 844 px) tomando como referencia las Pautas de Accesibilidad para el Contenido Web **WCAG 2.2 nivel AA** (W3C, 2023). Para asegurar resultados verificables, se aplicaron **dos técnicas de medición sobre las capturas del prototipo** y una **revisión de diseño**:
+Se auditó el prototipo navegable (pantallas P02, P03 y P04, marco 390 × 844 px) tomando como referencia las Pautas de Accesibilidad para el Contenido Web **WCAG 2.2 nivel AA** (World Wide Web Consortium [W3C], 2023). Para asegurar resultados verificables, se aplicaron **dos técnicas de medición sobre las capturas del prototipo** y una **revisión de diseño**:
 
 1. **Verificación de relación de contraste de color**, midiendo el color real de los píxeles de las capturas (criterios WCAG 1.4.3 Contraste mínimo ≥ 4,5:1 para texto normal y 1.4.11 Contraste no textual ≥ 3:1).
 2. **Inspección de tamaño de objetivo táctil y espaciado**, medido sobre las capturas a escala 2,04 (criterio WCAG 2.5.8 Tamaño del objetivo mínimo ≥ 24 × 24 CSS px; recomendación de plataforma ≥ 44 × 44 px).

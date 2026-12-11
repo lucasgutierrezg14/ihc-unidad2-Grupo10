@@ -2,6 +2,8 @@
 
 Se aplicaron las 10 heurísticas de Nielsen (1994) sobre las pantallas P02, P03 y P04 del prototipo. Para cada hallazgo se usó la escala de severidad de Nielsen: **0** no es un problema · **1** cosmético · **2** menor · **3** mayor (prioridad alta) · **4** catastrófico.
 
+**Evaluadores.** La evaluación fue realizada por una sola persona del equipo y no por un grupo de evaluadores independientes. Es una limitación: según Nielsen (1994), entre 3 y 5 evaluadores que trabajan por separado detectan hasta un 75 % de los problemas de una interfaz, por lo que esta lista no es exhaustiva y debería ampliarse con evaluadores adicionales en la siguiente iteración.
+
 ### 11.1 Tabla de hallazgos
 
 | ID | Heurística (Nielsen) | Pantalla | Hallazgo | Sev. |
