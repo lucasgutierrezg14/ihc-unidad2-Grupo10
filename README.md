@@ -1,4 +1,4 @@
-# Proyecto Unidad 2 – Interacción Humano Computador (Grupo 10)
+# Proyecto Unidades  3 – Interacción Humano Computador (Grupo 10)
 
 **Institución:** Universidad Mayor
 **Asignatura:** Interacción Humano Computador
@@ -32,11 +32,13 @@
 ## Estructura del Repositorio
 * `/docs`: Borradores de cada apartado del informe técnico y documentos de trabajo.
 * `/prototipo`: Bocetos iniciales, capturas de wireframes y enlace al prototipo navegable.
-* `/evidencias`: Capturas de pantalla del proceso de diseño, reuniones y validación de avances.
+* `/evidencias`: Capturas de pantalla del proceso de diseño, reuniones, sesiones de prueba y validación de avances.
 
 ---
 
 ## Índice de Documentos
+
+### Unidad 2 – Diseño de la solución
 
 El prefijo numérico de cada archivo coincide con el número de apartado del informe.
 
@@ -49,3 +51,17 @@ El prefijo numérico de cada archivo coincide con el número de apartado del inf
 | 7 | [Diseño visual y emocional](docs/07_diseno_visual_y_emocional.md) | Lucas Gutierrez Galmez |
 | 8 | [Prototipado](docs/08_prototipado.md) | Equipo |
 | 9 | [Uso de GitHub y referencias](docs/09_uso_github_y_referencias.md) | Lucas Gutierrez Galmez |
+
+### Unidad 3 – Evaluación e iteración del prototipo
+
+Los archivos continúan la numeración de la Unidad 2 (10 a 16). La primera columna indica el apartado que pide la ficha de la Unidad 3.
+
+| Apartado (Unidad 3) | Documento | Responsable |
+| :---: | :--- | :--- |
+| 1 | [Planificación de la evaluación](docs/10_planificacion_evaluacion.md) | Equipo |
+| 2 | [Evaluación heurística](docs/11_evaluacion_heuristica.md) | Equipo |
+| 3 | [Prueba de usabilidad con usuarios](docs/12_prueba_usabilidad.md) | Equipo |
+| 4 | [Métricas de usabilidad y UX](docs/13_metricas_usabilidad_ux.md) | Equipo |
+| 5 | [Evaluación de accesibilidad](docs/14_evaluacion_accesibilidad.md) | Equipo |
+| 6 y 7 | [Análisis y priorización de hallazgos](docs/15_analisis_priorizacion_hallazgos.md) | Equipo |
+| 8 | [Propuesta de rediseño e iteración](docs/16_propuesta_rediseno.md) | Equipo |
